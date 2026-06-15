@@ -30,7 +30,7 @@ struct json_msg {
   String id;
   int16_t r;
   int16_t b;
-  int16_t v;
+  float v;
   float pw;
   int16_t l;
   String m;
